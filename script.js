@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     {
       title: "Eu e você",
-      text: "Foi uma das que eu mais apreciei e até ficou em um fundo de conversa nosso.",
+      text: "Foi uma das fotos que eu mais apreciei e até ficou em um fundo de conversa nosso.",
       photo: "fotos/IMG-20260814-WA0140.jpg"
     },
 
@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     {
       title: "O filtro",
-      text: "Gosto de lembrar desse dia, eu lembro de como eu fiquei estranhando você querer tirar uma foto comigo.",
+      text: "Gosto de lembrar desse dia, eu lembro de como eu fiquei estranhando você querer tirar uma foto comigo. E foi nesse dia que a gente falou que se amava pela primeira vez KKKK",
       photo: "fotos/IMG-20261127-WA0047.jpg"
     },
 
@@ -262,12 +262,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     {
       title: "Um presente para você 🎁",
-      text: "Obrigada por ter mandado aquela mensagem naquele dia, eu agradeço todos os dias por ter você ao meu lado e adorover você evoluir cada vez mais e se tornar alguém tão incrível, eu te admiro muito, meu amor. ❤️"
+      text: "Obrigada por ter mandado aquela mensagem naquele dia, eu agradeço todos os dias por ter você ao meu lado e adoro ver você evoluir cada vez mais e se tornar alguém tão incrível, eu te admiro muito meu amor. ❤️"
     },
 
     {
       title: "Uma surpresa dourada ✨",
-      text: "Quero dizer apenas que antes eu não me via em algum futuro, nem sequer pensava nisso e planejava só levar a vida como fosse de ser, mas com você do mu lado agora eu sei o que eu quero. Eu não minto quando digo que quero passar uma vida inteira com você, é muita verdade nisso. Saiba que eu vou estar aqui com você sempre e também em outras vidas"
+      text: "Quero dizer apenas que antes eu não me via em algum futuro, nem sequer pensava nisso e planejava só levar a vida como fosse de ser, mas com você do meu lado agora eu sei o que eu quero. Eu não minto quando digo que quero passar uma vida inteira com você, é muita verdade nisso. Saiba que eu vou estar aqui com você sempre e também em outras vidas."
     },
 
     {
