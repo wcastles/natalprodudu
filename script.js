@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       title: "Um momento especial",
       text: "Um daqueles momentos que merecem ficar guardados para sempre.",
-      photo: "fotos/IMG-20260614-WA0140.jpg"
+      photo: "fotos/IMG-20260814-WA0140.jpg"
     },
 
     {
@@ -98,13 +98,13 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       title: "Mais uma lembrança",
       text: "Que venham muitos outros momentos para recordar.",
-      photo: "fotos/IMG-20261212-WA0113.jpg"
+      photo: "fotos/IMG-20261212-WA0112.jpg"
     },
 
     {
       title: "Feliz Natal!",
       text: "Que este Natal seja mais uma lembrança bonita da nossa história. ❤️",
-      photo: "fotos/IMG-20261222-WA0059.jpeg"
+      photo: "fotos/IMG-20261222-WA0009.jpeg"
     }
 
   ];
