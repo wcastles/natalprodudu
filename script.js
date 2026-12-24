@@ -42,68 +42,68 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // BOLINHA 1 - FOTO FAVORITA NO TOPO
     {
-      title: "Nossa foto favorita",
-      text: "Aqui vai uma lembrança especial nossa. ❤️",
+      title: "Minha foto preferida",
+      text: "Meu amor, essa é uma das nossas fotos mais bonitas. ❤️",
       photo: "fotos/IMG-20261212-WA0109.jpg"
     },
 
     {
-      title: "Um momento especial",
-      text: "Um daqueles momentos que merecem ficar guardados para sempre.",
+      title: "Eu e você",
+      text: "Foi uma das que eu mais apreciei e até ficou em um fundo de conversa nosso.",
       photo: "fotos/IMG-20260814-WA0140.jpg"
     },
 
     {
-      title: "Você e eu",
-      text: "Uma foto, uma lembrança e tantos sentimentos envolvidos.",
+      title: "Sol na cara",
+      text: "Eu amo demais essa foto pelas memórias que ela carrega, um dia bem loco no jardim botânico.",
       photo: "fotos/IMG-20260928-WA0095.jpg"
     },
 
     {
-      title: "Meu sorriso favorito",
-      text: "Algumas pessoas tornam os dias mais especiais simplesmente por existirem.",
+      title: "Eu arrumando o cabelo",
+      text: "Essa ficou muito fofa por que não tem cara de ser uma foto forçada, sabe?.",
       photo: "fotos/IMG-20260928-WA0096.jpg"
     },
 
     {
-      title: "Nossa história",
-      text: "Cada momento faz parte de uma história que ainda estamos escrevendo.",
+      title: "Beijocas",
+      text: "Outra do dia do jardim, foi um dos melhores passeios que tivemos juntos, sério.",
       photo: "fotos/IMG-20260928-WA0097.jpg"
     },
 
     {
-      title: "Um carinho",
-      text: "Que nunca faltem motivos para sorrirmos juntos.",
+      title: "A gente na sua casinha",
+      text: "Gosto de olhar para essa foto e imaginar a gente adulto dividindo nossa cama na ilha.",
       photo: "fotos/IMG-20261004-WA0010.jpg"
     },
 
     {
-      title: "Minha companhia",
-      text: "Os momentos mais simples também podem se tornar inesquecíveis.",
+      title: "Você bem fortinho",
+      text: "Também uma das fotos mais loucas e legais que a gente tem juntos.",
       photo: "fotos/IMG-20261113-WA0024.jpg"
     },
 
     {
-      title: "Uma memória",
-      text: "Quero guardar com carinho cada pedacinho da nossa história.",
+      title: "O filtro",
+      text: "Gosto de lembrar desse dia, eu lembro de como eu fiquei estranhando você querer tirar uma foto comigo.",
       photo: "fotos/IMG-20261127-WA0047.jpg"
     },
 
     {
-      title: "Meu presente",
-      text: "Entre tantas coisas bonitas, conhecer você foi uma surpresa especial.",
+      title: "Oi, escondida",
+      text: "Essa foto é uma das mais fofas, ok.",
       photo: "fotos/IMG-20261205-WA0048.jpeg"
     },
 
     {
-      title: "Mais uma lembrança",
-      text: "Que venham muitos outros momentos para recordar.",
+      title: "Nós no mueller",
+      text: "Eu amo todos os rolês que a gente dá e esse foi um dos mais fofos e calmos.",
       photo: "fotos/IMG-20261212-WA0112.jpg"
     },
 
     {
       title: "Feliz Natal!",
-      text: "Que este Natal seja mais uma lembrança bonita da nossa história. ❤️",
+      text: "Nossa fotinha mais recente que ficou uma gracinha. Eu te amo muito meu amorzinho. ❤️",
       photo: "fotos/IMG-20261222-WA0009.jpeg"
     }
 
@@ -262,17 +262,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
     {
       title: "Um presente para você 🎁",
-      text: "Este presente é só uma pequena forma de demonstrar o quanto você é especial. Feliz Natal! ❤️"
+      text: "Obrigada por ter mandado aquela mensagem naquele dia, eu agradeço todos os dias por ter você ao meu lado e adorover você evoluir cada vez mais e se tornar alguém tão incrível, eu te admiro muito, meu amor. ❤️"
     },
 
     {
       title: "Uma surpresa dourada ✨",
-      text: "Que a nossa história continue cheia de momentos bonitos, carinho e lembranças especiais."
+      text: "Quero dizer apenas que antes eu não me via em algum futuro, nem sequer pensava nisso e planejava só levar a vida como fosse de ser, mas com você do mu lado agora eu sei o que eu quero. Eu não minto quando digo que quero passar uma vida inteira com você, é muita verdade nisso. Saiba que eu vou estar aqui com você sempre e também em outras vidas"
     },
 
     {
-      title: "Meu último presente 🎄",
-      text: "O presente mais bonito é poder compartilhar momentos especiais com você. Feliz Natal, Dudu!"
+      title: "Seu último presente 🎄",
+      text: "Você foi meu melhor presentinho de aniversário atrasado KKKK eu fiz esse site de todo meu coração e espero que você tenha gostado, eu te amo muito. Feliz Natal, meu amor, Ashualak!"
     }
 
   ];
